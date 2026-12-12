@@ -11,13 +11,13 @@ int main() {
     double amount;
     char choice;
 
-    cout << "Enter principal amount: $";
+    cout << "Please enter your initial investment amount: ";
     cin >> principal;
     cout << "Enter annual interest rate (%): ";
     cin >> rate;
     cout << "Enter investment term (years): ";
     cin >> time;
-
+// Calculate the compound interest earned over time.
     rate = rate / 100.0;
 
     simpleInterest = calculateSimpleInterest(principal, rate, time);
